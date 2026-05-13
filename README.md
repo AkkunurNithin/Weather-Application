@@ -9,7 +9,7 @@ Real-time weather forecast web app with city search, temperature, humidity, and 
 A responsive weather web application that shows real-time weather information for any city using a weather API. The application displays temperature, weather conditions, humidity, and wind details with a clean user interface.
 
 
-🛠️ Tech Stack
+==>Tech Stack
 =>Frontend
 HTML5
 CSS3
@@ -24,13 +24,13 @@ Netlify
 => Result Screenshot
 ![Screenshot_19-3-2026_165852_localhost](https://github.com/user-attachments/assets/b9253c69-1032-4d51-b320-7c869b356777)
 
-💡 Future Improvements
+==> Future Improvements
 =>7 day weather forecast
 =>Dark / Light mode
 =>Location based weather
 =>Weather icons animations
 
-If you like this project, consider giving it a ⭐ on GitHub.
+If you like this project, consider giving it a  on GitHub.
 
 Connect with me:
 
